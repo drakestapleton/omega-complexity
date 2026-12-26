@@ -1,5 +1,5 @@
 #!/bin/sh
-# SPDX-License-Identifier: Apache-2.0 WITH LLVM-exception
+# SPDX-License-Identifier: MIT
 # scripts/run_vpvnp_1pflop_collider.sh -- Reproducible driver for the VP != VNP 1-PFLOP Collider Audit
 # Usage: sh scripts/run_vpvnp_1pflop_collider.sh {local|lean|spark_lean|spark_1pflop|all}
 set -eu
